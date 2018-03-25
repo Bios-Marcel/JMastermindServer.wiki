@@ -1,4 +1,4 @@
-The `auth` paths is the one in charge for authorization of the players.
+The `auth` path is the one in charge for authorization of players.
 
 # Endpoints
 ### login
