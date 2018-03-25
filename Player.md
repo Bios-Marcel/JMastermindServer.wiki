@@ -1,4 +1,4 @@
-This data type is internally used to represent a player.
+This data type is used to represent a player.
 
 # Fields
 **name**: *String* - The name which will be displayed to other players
