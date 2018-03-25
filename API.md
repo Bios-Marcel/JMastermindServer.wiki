@@ -1,6 +1,6 @@
-The API consists of multiple endpoints, those are listed below.
+The API consists of multiple paths, those are listed below.
 
-# Endpoints
+# Paths
 * [auth]()
 * [lobby]()
 * [round]()
