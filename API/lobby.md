@@ -1,4 +1,4 @@
-The `auth` path is the one in charge for authorization of players.
+The `lobby` path is the one in charge for creating lobbies, closing, joining and leaving them.
 
 # Endpoints
 >## create
